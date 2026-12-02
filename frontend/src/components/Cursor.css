@@ -1,0 +1,23 @@
+#cursor {
+  position: fixed;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--teal);
+  pointer-events: none;
+  z-index: 9999;
+  mix-blend-mode: difference;
+  transition: transform 0.15s ease, width 0.25s, height 0.25s;
+}
+
+#cursor-ring {
+  position: fixed;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1.5px solid var(--teal);
+  pointer-events: none;
+  z-index: 9998;
+  transition: transform 0.35s ease, opacity 0.3s;
+  opacity: 0.5;
+}

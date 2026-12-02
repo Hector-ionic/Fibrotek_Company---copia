@@ -1,0 +1,65 @@
+#services { background: var(--c0); }
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.srv-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 36px 28px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+.srv-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(0,212,170,.08), transparent);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.srv-card:hover { transform: translateY(-8px); border-color: var(--teal); box-shadow: 0 20px 60px rgba(0,0,0,.4); }
+.srv-card:hover::after { opacity: 1; }
+.srv-num {
+  font-family: var(--font-head);
+  font-size: 56px;
+  font-weight: 800;
+  color: rgba(0,212,170,.1);
+  position: absolute;
+  top: 20px; right: 24px;
+  line-height: 1;
+  pointer-events: none;
+}
+.srv-icon-wrap {
+  width: 56px; height: 56px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(0,212,170,.2), rgba(0,212,170,.05));
+  border: 1px solid rgba(0,212,170,.3);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 24px;
+  margin-bottom: 20px;
+  transition: transform 0.3s;
+}
+.srv-card:hover .srv-icon-wrap { transform: scale(1.1) rotate(-5deg); }
+.srv-card h3 { font-family: var(--font-head); font-size: 22px; font-weight: 700; color: var(--white); margin-bottom: 10px; }
+.srv-card p  { font-size: 14px; color: var(--muted); line-height: 1.6; }
+.srv-tag {
+  display: inline-block;
+  margin-top: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--teal);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  background: rgba(0,212,170,.1);
+  border-radius: 100px;
+}
+
+@media (max-width: 900px) {
+  .services-grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,44 @@
+.wa-float {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  z-index: 400;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.wa-bubble {
+  display: none;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 16px 20px;
+  font-size: 14px;
+  color: var(--white);
+  max-width: 220px;
+  text-align: right;
+  animation: fadeUp 0.3s ease;
+}
+.wa-float:hover .wa-bubble { display: block; }
+
+.wa-btn {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #25d366, #128c7e);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-decoration: none;
+  cursor: none;
+  box-shadow: 0 4px 24px rgba(37,211,102,.4);
+  transition: transform 0.25s, box-shadow 0.25s;
+  animation: waPulse 3s ease-in-out infinite;
+}
+.wa-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 32px rgba(37,211,102,.6);
+}

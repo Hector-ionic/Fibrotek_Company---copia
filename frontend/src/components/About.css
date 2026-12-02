@@ -1,0 +1,83 @@
+#about {
+  background: var(--c1);
+  overflow: hidden;
+}
+#about .container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+.about-text .section-sub { max-width: 100%; }
+
+.about-list { margin-top: 32px; display: flex; flex-direction: column; gap: 16px; }
+.about-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px;
+  background: rgba(0,212,170,.05);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  transition: background 0.25s;
+}
+.about-item:hover { background: rgba(0,212,170,.12); }
+.about-icon {
+  width: 40px; height: 40px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--teal), var(--teal2));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px; flex-shrink: 0;
+}
+.about-item h4 { font-size: 15px; font-weight: 600; color: var(--white); margin-bottom: 4px; }
+.about-item p  { font-size: 13px; color: var(--muted); line-height: 1.5; }
+
+/* Visual side */
+.about-visual { position: relative; }
+.about-big-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 40px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.about-big-card::before {
+  content: 'FIBROTEK';
+  position: absolute;
+  font-family: var(--font-head);
+  font-size: 120px;
+  font-weight: 800;
+  color: rgba(0,212,170,.04);
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+  pointer-events: none;
+}
+.big-stat { margin-bottom: 32px; }
+.big-num {
+  font-family: var(--font-head);
+  font-size: 80px;
+  font-weight: 800;
+  color: transparent;
+  background: linear-gradient(135deg, var(--teal), var(--amber));
+  -webkit-background-clip: text;
+  background-clip: text;
+  line-height: 1;
+}
+.big-lbl { font-size: 14px; color: var(--muted); margin-top: 8px; text-transform: uppercase; letter-spacing: 1px; }
+
+.mini-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 24px; }
+.ms-card {
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(255,255,255,.07);
+  border-radius: 12px;
+  padding: 20px;
+}
+.ms-n { font-family: var(--font-head); font-size: 28px; font-weight: 700; color: var(--orange); }
+.ms-l { font-size: 12px; color: var(--muted); margin-top: 4px; }
+
+@media (max-width: 900px) {
+  #about .container { grid-template-columns: 1fr; gap: 40px; }
+}
